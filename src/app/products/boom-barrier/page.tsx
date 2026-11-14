@@ -250,7 +250,7 @@ export default function BoomBarrier() {
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
         />
         <div className="absolute inset-0 bg-gradient-to-l from-black/80 via-black/50 to-transparent" />
-        <div className="absolute inset-y-0 right-[8%] flex max-w-[78%] flex-col justify-center text-white sm:right-[12%] sm:max-w-md md:left-[66%] md:right-[3%] md:max-w-none">
+        <div className="absolute inset-y-0 right-[8%] flex max-w-[78%] flex-col justify-center text-white sm:right-[12%] sm:max-w-md md:left-[62%] md:right-[3%] md:max-w-none">
           <h1 className="mb-2 text-lg font-bold leading-none sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">
             Boom <span className="text-orange-500">Barrier</span>
           </h1>
@@ -258,7 +258,7 @@ export default function BoomBarrier() {
             Quick 5
           </h2>
           <div className="mt-3 h-0.5 w-full max-w-sm bg-white sm:mt-5 md:h-1" />
-          <p className="mt-3 hidden max-w-sm text-xs leading-relaxed text-gray-100 sm:mt-5 sm:block sm:text-sm md:text-base lg:text-lg">
+          <p className="mt-3 hidden max-w-sm text-xs leading-relaxed text-gray-100 sm:mt-5 sm:block sm:text-base">
             At Synergy Access, we specialize in the design and manufacturing of high-performance automatic boom barriers that ensure secure and efficient access control for your premises.
           </p>
         </div>
