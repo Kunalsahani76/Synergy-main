@@ -8,7 +8,7 @@ import Image from 'next/image';
 import Form from '../../components/form';
 import InternalLinks from '@/components/SEO/InternalLinks';
 
-const consult = '/assets/contactbanner.jpg';
+const consult = '/assets/Updated-Nov/Contact.png';
 
 const Contact: React.FC = () => {
   // Animation variants

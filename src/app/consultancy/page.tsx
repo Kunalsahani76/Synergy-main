@@ -6,7 +6,7 @@ import Image from 'next/image';
 import InternalLinks from '@/components/SEO/InternalLinks';
 
 // Image paths (point to public folder)
-const consult = '/assets/consultancy.jpg';
+const consult = '/assets/Updated-Nov/Consultancy Page.png';
 const Access = '/assets/control.jpg';
 
 const Consultancy = () => {

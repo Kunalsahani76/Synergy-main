@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Search, Calendar, Folder, MessageSquare, Phone } from 'lucide-react';
 import InternalLinks from '@/components/SEO/InternalLinks';
-const blog = '/assets/newandblog.jpg';
+const blog = '/assets/Updated-Nov/Blog Page.png';
 const anpr = '/assets/Automatic Number.jpeg'
 const Bollard = '/assets/bollard.jpg';
 const barrier = '/assets/barrier.png'

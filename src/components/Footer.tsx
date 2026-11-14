@@ -54,7 +54,7 @@ const Footer: React.FC = () => {
           <div className="space-y-6">
             <Link href="/" className="flex items-center space-x-2">
               <Image
-                src="/Updated/synergy/icon.png"
+                src="/assets/Updated-Nov/Logo with TM Transparent.png"
                 alt="Synergy Access Logo"
                 width={125}
                 height={156}

@@ -4,7 +4,7 @@ import Form from '../../components/form';
 import Head from 'next/head';
 import InternalLinks from '@/components/SEO/InternalLinks';
 const boom = '/assets/Boom-Barrier.jpeg';
-const banner = '/assets/assistence.jpg'
+const banner = '/assets/Updated-Nov/Assistance Page.png'
 
 const Assistance: React.FC = () => {
   return (
