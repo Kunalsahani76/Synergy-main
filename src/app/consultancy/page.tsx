@@ -6,7 +6,7 @@ import Image from 'next/image';
 import InternalLinks from '@/components/SEO/InternalLinks';
 
 // Image paths (point to public folder)
-const consult = '/assets/Updated-Nov/Consultancy Page.png';
+const consult = '/assets/Updated-Nov/consultancy-new.png';
 const Access = '/assets/control.jpg';
 
 const Consultancy = () => {
@@ -80,16 +80,22 @@ const Consultancy = () => {
       </Head>
 
       {/* Responsive Top Banner Image */}
-      <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px] mb-8">
+      <div className="relative w-full aspect-[1366/520] mb-8">
         <Image
           src={consult}
           alt="Consultancy Banner"
           fill
           priority
-          className="object-cover object-center"
+          className="object-contain object-center"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
         />
-
+        <div className="absolute inset-0 flex items-center px-6 text-white sm:inset-y-0 sm:left-[52%] sm:right-[5%] sm:px-0">
+          <div className="w-full sm:max-w-2xl">
+            <div className="mb-1 h-0.5 w-10 bg-orange-500 sm:mb-2 sm:w-16" />
+            <h1 className="mb-2 text-xl font-bold leading-tight sm:text-3xl md:text-4xl lg:text-5xl">Consultancy</h1>
+            <p className="text-[10px] leading-snug text-gray-100 sm:text-xs md:text-sm lg:text-base">At Synergy Access, we offer expert consultancy services tailored to help you optimize your operations, streamline workflows, and achieve business excellence. Our experienced consultants provide in-depth analysis, strategic planning, and actionable insights to ensure your organization reaches its full potential.</p>
+          </div>
+        </div>
       </div>
 
       {/* Main Content */}

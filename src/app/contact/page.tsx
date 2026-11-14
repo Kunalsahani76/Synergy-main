@@ -8,7 +8,7 @@ import Image from 'next/image';
 import Form from '../../components/form';
 import InternalLinks from '@/components/SEO/InternalLinks';
 
-const consult = '/assets/Updated-Nov/Contact.png';
+const consult = '/assets/Updated-Nov/Contact-new.png';
 
 const Contact: React.FC = () => {
   // Animation variants
@@ -100,16 +100,22 @@ const Contact: React.FC = () => {
       </Head>
 
      {/* Responsive Top Banner Image */}
-           <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px] mb-8">
+           <div className="relative w-full aspect-[1366/520] mb-8">
              <Image
                src={consult}
                alt="Consultancy Banner"
                fill
                priority
-               className="object-cover object-center"
+               className="object-contain object-center"
                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
              />
-             
+             <div className="absolute inset-0 flex items-center px-6 text-white sm:inset-y-0 sm:left-[52%] sm:right-[5%] sm:px-0">
+               <div className="w-full sm:max-w-2xl">
+                 <div className="mb-1 h-0.5 w-10 bg-orange-500 sm:mb-2 sm:w-16" />
+                 <h1 className="mb-2 text-xl font-bold leading-tight sm:text-3xl md:text-4xl lg:text-5xl">Contact <span className="text-orange-500">Us</span></h1>
+                 <p className="text-[10px] leading-snug text-gray-100 sm:text-xs md:text-sm lg:text-base">Have questions about our products or need a custom solution? We&apos;re here to help you find the perfect entrance automation system.</p>
+               </div>
+             </div>
            </div>
 
       {/* Contact Information Cards */}
