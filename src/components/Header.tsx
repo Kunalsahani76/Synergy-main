@@ -3,7 +3,7 @@
 import React, { useState } from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Mail, Phone, Facebook, Twitter, Linkedin, Menu, X } from 'lucide-react'
+import { Mail, Phone, Menu, X } from 'lucide-react'
 import ProductsDropdown from './Dropdown'
 import Image from 'next/image'
 
@@ -11,27 +11,6 @@ const contactInfo = {
   email: "business@synergy-access.com",
   phone: "+91 99993 39265"
 }
-
-const socialLinks = [
-  {
-    icon: <Facebook className="w-4 h-4" />,
-    href: "#",
-    label: "Facebook",
-    color: "text-[#3B5998]"
-  },
-  {
-    icon: <Twitter className="w-4 h-4" />,
-    href: "#",
-    label: "Twitter",
-    color: "text-black"
-  },
-  {
-    icon: <Linkedin className="w-4 h-4" />,
-    href: "#",
-    label: "LinkedIn",
-    color: "text-blue-800"
-  }
-]
 
 const Header: React.FC = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
@@ -41,10 +20,10 @@ const Header: React.FC = () => {
   return (
     <header className="w-full relative">
       {/* Top Bar */}
-      <div className="fixed top-0 left-0 z-50 w-full py-2 bg-white border-b border-gray-200 hidden sm:block">
+      <div className="fixed top-0 left-0 z-50 w-full py-2 bg-white hidden sm:block">
         <div className="container px-2 mx-auto md:px-4">
           <div className="flex flex-col items-center justify-between gap-1 md:flex-row">
-            <div className="flex flex-col items-center w-full gap-1 md:flex-row md:gap-2 md:w-auto">
+            <div className="flex flex-col items-center w-full gap-1 md:flex-row md:gap-2 md:w-auto md:ml-auto">
               <div className="flex items-center gap-1">
                 <Mail className="w-4 h-4 text-blue-500" />
                 <span className="text-xs text-black md:text-sm">Mail Us On</span>
@@ -60,25 +39,6 @@ const Header: React.FC = () => {
                 </a>
               </div>
             </div>
-            <div className="flex items-center gap-2">
-              <Link href="/contact">
-                <button className="px-3 py-1 text-xs text-white bg-violet-500 hover:bg-violet-600 rounded-md">
-                  Request Demo
-                </button>
-              </Link>
-              <div className="flex gap-2">
-                {socialLinks.map((social) => (
-                  <a
-                    key={social.label}
-                    href={social.href}
-                    aria-label={social.label}
-                    className="p-2 bg-white rounded-lg shadow hover:shadow-md"
-                  >
-                    <span className={social.color}>{social.icon}</span>
-                  </a>
-                ))}
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -88,7 +48,7 @@ const Header: React.FC = () => {
         <div className="container px-2 mx-auto md:px-4">
           <div className="flex items-center justify-between h-14 md:h-16">
             <Link href="/" className="flex items-center min-w-[120px]">
-              <Image src="/assets/Updated-Nov/Logo with TM Transparent.png" alt="Synergy Access Logo" width={120} height={40} priority className="w-auto h-12 sm:h-15" />
+              <Image src="/assets/Updated-Nov/Logo with TM Transparent.png" alt="Synergy Access Logo" width={120} height={40} priority className="w-auto h-14 sm:h-16" />
             </Link>
             {/* Desktop Nav */}
             <div className="items-center justify-center flex-1 hidden ml-4 lg:flex">
