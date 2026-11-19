@@ -370,22 +370,6 @@ export default function Home() {
 
                 <Link href="/about" aria-label="Learn more about Synergy Access">
                   <motion.div
-                    className="absolute bottom-4 right-4 h-32 w-32 overflow-hidden rounded-xl border-4 border-white bg-white shadow-xl sm:h-40 sm:w-40 md:h-48 md:w-48"
-                    whileHover={{ scale: 1.05, rotate: -2 }}
-                    transition={{ duration: 0.3 }}
-                  >
-                    <Image
-                      src={images.boom2}
-                      alt="Access control"
-                      fill
-                      className="object-contain"
-                      sizes="200px"
-                    />
-                  </motion.div>
-                </Link>
-
-                <Link href="/about" aria-label="Learn more about Synergy Access">
-                  <motion.div
                     className="absolute -right-2 -top-2 z-10 flex h-20 w-20 items-center justify-center rounded-full border-2 border-white bg-gradient-to-br from-blue-600 to-red-400 text-white shadow-xl ring-4 ring-red-200/30 sm:-right-4 sm:-top-4 sm:h-28 sm:w-28"
                     initial={{ opacity: 0, scale: 0, rotate: -180 }}
                     whileInView={{ opacity: 1, scale: 1, rotate: 0 }}

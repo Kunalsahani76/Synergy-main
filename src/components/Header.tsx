@@ -20,7 +20,7 @@ const Header: React.FC = () => {
   return (
     <header className="w-full relative">
       {/* Top Bar */}
-      <div className="fixed top-0 left-0 z-50 w-full py-2 bg-white hidden sm:block">
+      <div className="fixed top-0 left-0 z-50 w-full h-10 bg-white hidden sm:flex items-center">
         <div className="container px-2 mx-auto md:px-4">
           <div className="flex flex-col items-center justify-between gap-1 md:flex-row">
             <div className="flex flex-col items-center w-full gap-1 md:flex-row md:gap-2 md:w-auto md:ml-auto">
