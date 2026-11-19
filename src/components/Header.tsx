@@ -47,8 +47,8 @@ const Header: React.FC = () => {
       <nav className="fixed top-0 sm:top-[40px] left-0 w-full z-50 bg-white border-b border-gray-200">
         <div className="container px-2 mx-auto md:px-4">
           <div className="flex items-center justify-between h-14 md:h-16">
-            <Link href="/" className="flex items-center min-w-[120px]">
-              <Image src="/assets/Updated-Nov/Logo with TM Transparent.png" alt="Synergy Access Logo" width={120} height={40} priority className="w-auto h-14 sm:h-16" />
+            <Link href="/" className="relative flex items-center min-w-[120px]">
+              <Image src="/assets/Updated-Nov/Logo with TM Transparent.png" alt="Synergy Access Logo" width={125} height={156} priority className="w-auto h-14 object-contain sm:absolute sm:left-0 sm:top-[-88px] sm:h-[156px] sm:w-[125px]" />
             </Link>
             {/* Desktop Nav */}
             <div className="items-center justify-center flex-1 hidden ml-4 lg:flex">
