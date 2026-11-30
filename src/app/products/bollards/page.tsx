@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ShieldCheck, Building2, KeyRound,  Users, Shield, Wrench, Clock, Database } from "lucide-react";
 const bannerImage = '/assets/SYS-RB.jpg';
 const banner1 = '/assets/SYS-RB-900.jpg';
-const banner = '/assets/banner1.jpeg';
+const banner = '/Updated/Updated-November/Gate Automation Hero Images/Bollard.png';
 import Image from 'next/image';
 import Link from 'next/link';
 import Head from "next/head";
@@ -56,12 +56,22 @@ export default function Bollards() {
       <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
               <Image
                 src={banner}
-                alt="About Synergy Access Banner"
+                alt="Hydraulic rising bollards"
                 fill
                 priority
                 className="object-cover object-center"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-              />             
+              />
+              <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+                <div className="max-w-xl text-white">
+                  <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+                  <h1 className="mb-2 text-lg font-bold leading-none sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">Hydraulic Rising Bollards</h1>
+                  <p className="mb-2 text-base font-semibold sm:mb-3 sm:text-xl">SYS-4 Bollards</p>
+                  <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+                    Hydraulic rising bollards are advanced access control systems designed to provide robust security and regulate vehicular movement in sensitive or high-traffic zones.
+                  </p>
+                </div>
+              </div>
             </div>
 
       {/* Main Content */}

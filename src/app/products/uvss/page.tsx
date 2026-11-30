@@ -6,7 +6,7 @@ import Head from "next/head";
 import Image from "next/image";
 
 const UvssBanner = '/assets/uvss.png';
-const uvssimg = '/assets/UVSS.jpeg';
+const uvssimg = '/Updated/Updated-November/Gate Automation Hero Images/UVSS.png';
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
@@ -55,12 +55,21 @@ export default function Uvss() {
       <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
               <Image
                 src={uvssimg}
-                alt="About Synergy Access Banner"
+                alt="Under Vehicle Surveillance System (UVSS)"
                 fill
                 priority
                 className="object-cover object-center"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-              />             
+              />
+              <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+                <div className="max-w-xl text-white">
+                  <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+                  <h1 className="mb-2 text-lg font-bold leading-tight sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">Under Vehicle Surveillance System</h1>
+                  <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+                    The Under Vehicle Surveillance System (UVSS) is a next-generation security solution engineered to fortify perimeter control and detect hidden threats with unmatched precision. Designed for critical infrastructure and high-security environments.
+                  </p>
+                </div>
+              </div>
             </div>
 
       {/* Main Content */}

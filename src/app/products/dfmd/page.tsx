@@ -5,7 +5,7 @@ import { ShieldCheck, Building2, KeyRound, Users, Shield, Wrench, Clock, Databas
 import Head from "next/head";
 const DfmdBanner = '/assets/dfmd.png';
 
-const banner = '/assets/DFMD.jpg';
+const banner = '/Updated/Updated-November/Gate Automation Hero Images/DFMD.png';
 import Image from 'next/image';
 
 const fadeIn = {
@@ -56,12 +56,21 @@ export default function Dfmd() {
        <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
               <Image
                 src={banner}
-                alt="About Synergy Access Banner"
+                alt="Door Frame Metal Detector"
                 fill
                 priority
                 className="object-cover object-center"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-              />             
+              />
+              <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+                <div className="max-w-xl text-white">
+                  <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+                  <h1 className="mb-2 text-lg font-bold leading-tight sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">Door Frame Metal Detector</h1>
+                  <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+                    Tailored for high-traffic areas, entrances, and checkpoints, the DFMD is designed to efficiently detect metallic objects on individuals passing through its frame, ensuring thorough and non-intrusive security screening.
+                  </p>
+                </div>
+              </div>
             </div>
 
       {/* Main Content */}

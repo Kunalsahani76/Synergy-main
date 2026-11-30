@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Head from "next/head";
 import Image from "next/image";
 
-const scanner = '../../assets/xray.jpeg';
+const scanner = '/Updated/Updated-November/Gate Automation Hero Images/X-ray Baggage.png';
 const BaggageScannerBanner = '/assets/Baggage-scanner.jpeg';
 const scannerDiagram = '/assets/Baggage-scanner.jpeg';
 const securityCheckpoint = '/assets/Supermacy-7.jpg';
@@ -78,12 +78,21 @@ export default function BaggageScanner() {
       <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
               <Image
                 src={scanner}
-                alt="About Synergy Access Banner"
+                alt="X-ray baggage scanner"
                 fill
                 priority
                 className="object-cover object-center"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-              />             
+              />
+              <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+                <div className="max-w-xl text-white">
+                  <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+                  <h1 className="mb-2 text-lg font-bold leading-tight sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">X-Ray Baggage Scanner</h1>
+                  <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+                    The X-ray baggage scanner is a state-of-the-art security solution designed for the thorough screening of luggage, parcels, and packages.
+                  </p>
+                </div>
+              </div>
             </div>
 
       {/* Main Content */}

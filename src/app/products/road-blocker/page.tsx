@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ShieldCheck, Building2, KeyRound, Users, Shield, Wrench, Clock, Database } from "lucide-react";
 import Head from "next/head";
 const RoadBlockerBanner = '/assets/ROAD-BLCOKER-2.jpg';
-const road = '/assets/roadblocker.jpeg';
+const road = '/Updated/Updated-November/Gate Automation Hero Images/roadblocker.png';
 import Image from 'next/image';
 
 
@@ -56,12 +56,23 @@ export default function RoadBlocker() {
      <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
              <Image
                src={road}
-               alt="About Synergy Access Banner"
+               alt="SYS-BHIM-12 road blocker"
                fill
                priority
                className="object-cover object-center"
                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-             />             
+             />
+             <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-transparent" />
+             <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+               <div className="max-w-2xl text-white">
+                 <h1 className="mb-1 text-2xl font-bold leading-tight text-orange-500 sm:text-3xl md:text-4xl lg:text-5xl">Road Blocker</h1>
+                 <h2 className="mb-3 text-lg font-bold sm:text-xl md:text-2xl">SYS-BHIM-12</h2>
+                 <div className="mb-3 h-0.5 w-full bg-white sm:mb-4 md:h-1" />
+                 <p className="text-xs leading-relaxed sm:text-sm md:text-base lg:text-lg">
+                   The SYS-BHIM-12 is a heavy-duty road blocker engineered to deliver maximum security against unauthorized vehicular intrusion. Purpose-built to withstand extreme impact, this model is certified to provide K12 equivalent protection, making it a top-tier choice for Hostile Vehicle Mitigation (HVM).
+                 </p>
+               </div>
+             </div>
            </div>
 
       {/* Main Content */}

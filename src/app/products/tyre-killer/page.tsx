@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ShieldCheck, Building2, KeyRound, Users } from "lucide-react";
 import Head from "next/head";
 const TyreKillerMain = '/assets/Tyre-killer.jpeg';
-const killer = '/assets/tyrekiller.jpeg';
+const killer = '/Updated/Updated-November/Gate Automation Hero Images/tyrekiller.png';
 import Image from 'next/image';
 
 
@@ -57,12 +57,21 @@ export default function TyreKiller() {
  <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
         <Image
           src={killer}
-          alt="About Synergy Access Banner"
+          alt="Tyre killer vehicle barrier"
           fill
           priority
           className="object-cover object-center"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-        />             
+        />
+        <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+          <div className="max-w-xl text-white">
+            <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+            <h1 className="mb-2 text-lg font-bold leading-none sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">Tyre Killer</h1>
+            <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+              Hydraulic &amp; Electromechanical tyre killers are designed especially for entrance points to prevent force entry of vehicle. It prevents the entry from one direction only.
+            </p>
+          </div>
+        </div>
       </div>
       {/* Main Content */}
       <div className="container px-4 py-12 mx-auto sm:px-6 lg:py-16">

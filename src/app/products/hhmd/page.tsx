@@ -5,7 +5,7 @@ import { ShieldCheck, Building2, KeyRound, Users, Shield, Wrench, Clock, Databas
 import Head from "next/head";
 const HhmdBanner = '/assets/hhmd.png';
 import Image from "next/image";
-const banner = '/assets/hhmd.jpeg';
+const banner = '/Updated/Updated-November/Gate Automation Hero Images/hhmd.png';
 
 
 const fadeIn = {
@@ -55,12 +55,21 @@ export default function Hhmd() {
          <div className="relative w-full h-[180px] sm:h-[300px] md:h-[400px] lg:h-[500px] xl:h-[600px]">
                     <Image
                       src={banner}
-                      alt="About Synergy Access Banner"
+                      alt="Handheld Metal Detector"
                       fill
                       priority
                       className="object-cover object-center"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 100vw"
-                    />             
+                    />
+                    <div className="absolute inset-y-0 left-[62%] right-[4%] flex items-center">
+                      <div className="max-w-xl text-white">
+                        <div className="mb-2 h-0.5 w-10 bg-orange-500 sm:mb-3 sm:w-16 md:h-1" />
+                        <h1 className="mb-2 text-lg font-bold leading-tight sm:mb-3 sm:text-3xl md:text-4xl lg:text-5xl">Handheld Metal Detector</h1>
+                        <p className="hidden text-xs leading-relaxed text-gray-100 sm:block sm:text-sm md:text-base lg:text-lg">
+                          The Handheld Metal Detector (HHMD) emerges as a versatile and indispensable tool in the realm of security, offering swift and metal detection in various scenarios.
+                        </p>
+                      </div>
+                    </div>
                   </div>
 
       {/* Main Content */}
